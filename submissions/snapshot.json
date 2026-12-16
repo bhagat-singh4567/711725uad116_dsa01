@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:57:06Z",
+  "generated_at": "2026-12-16T09:11:43Z",
   "installation_id": "cc236880-6d07-4def-999a-b12227245ef5",
   "integrity_flags": [],
-  "log_head_hash": "7cf5963b400a243df0461158fc248dab83eed0d9bfe5bf0ac076538ba26aee2d",
-  "log_head_seq": 52,
-  "previous_commit": "dbc84c0227351157f0679f595c8571722db21916",
-  "previous_snapshot_hash": "c4d239749689b873d9129d546c2a21bce19ab4f60e59c920b7eb6f183820e054",
+  "log_head_hash": "4307325af7f7e408b076863d71acecaeb9cc3a25ef78c17abd4bbedfaeb9f7e5",
+  "log_head_seq": 61,
+  "previous_commit": "5edb6bbeb97e848188eab88a14ff0cde834e438b",
+  "previous_snapshot_hash": "75d6ad91149499d089adfd462fce789bcab2044e7f820f9b99ddcc46b797731f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7bfd1be3-d457-4c5f-91bd-48312c53e34f",
+  "snapshot_id": "eaa9866a-e1c5-48a0-bda4-193525c2f47a",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T08:46:39Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-16T09:07:53Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -339,7 +343,7 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 2,
+            "attempts": 3,
             "best_score": {
               "max": 1,
               "score": 1
@@ -358,7 +362,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m3-stack-queue"
       },
       {
@@ -650,7 +657,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 224
+    "xp_total": 228
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
